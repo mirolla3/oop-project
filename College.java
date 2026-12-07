@@ -1,14 +1,9 @@
-package oop_project;
+package oop.project;
 
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- *
- * @author User
- */
 public class College {
- 
 
     private String collegeName;
     private List<Student> students;
@@ -16,9 +11,9 @@ public class College {
     private List<Course> courses;
 
     public College() {
-        this.students=new ArrayList<>();
-        this.lecturers=new ArrayList<>();
-        this.courses=new ArrayList<>();
+        this.students = new ArrayList<>();
+        this.lecturers = new ArrayList<>();
+        this.courses = new ArrayList<>();
 
     }
 
@@ -53,15 +48,51 @@ public class College {
     public void setCourses(List<Course> courses) {
         this.courses = courses;
     }
-    
-    public void addStudent(Student student){
-    students.add(student);
+
+    public void addStudent(Student student) {
+        students.add(student);
     }
-    public void addCourse(Course course){
-    courses.add(course);
+
+    public void addCourse(Course course) {
+        courses.add(course);
     }
-    public void addLecturer (Lecturer lecturer){
+
+    public void addLecturer(Lecturer lecturer) {
         lecturers.add(lecturer);
     }
-    
+
+    //Linear Search
+    public void searchStudentById(String x) {
+        int n = students.size();
+        boolean found = false;
+
+        for (int i = 0; i < n; i++) {
+            if (students.get(i).getId().equals(x)) {
+                System.out.println("Student found at index " + i);
+                students.get(i).displayInfo();
+                found = true;
+                break;
+            }
+        }
+
+        if (!found) {
+            System.out.println("Student not found");
+        }
+    }
+
+    //Bubble Sort
+    public void sortStudentsByCGPA() {
+        int n = students.size();
+
+        for (int i = 0; i < n - 1; i++) {
+            for (int j = 0; j < n - i - 1; j++) {
+                if (students.get(j).getCGPA() > students.get(j + 1).getCGPA()) {
+                    Student temp = students.get(j);
+                    students.set(j, students.get(j + 1));
+                    students.set(j + 1, temp);
+                }
+            }
+        }
+    }
+
 }
