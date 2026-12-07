@@ -60,6 +60,46 @@ public class College {
     public void addLecturer(Lecturer lecturer) {
         lecturers.add(lecturer);
     }
+    // Find Student
+    public static Student findStudent(College college, String id) {
+
+        for (Student s : college.getStudents()) {
+
+            if (s.getId().equals(id)) {
+                return s;
+            }
+        }
+
+        return null;
+    }
+
+    // Find Lecturer
+    public static Lecturer findLecturer(
+            College college, String id) {
+
+        for (Lecturer l : college.getLecturers()) {
+
+            if (l.getId().equals(id)) {
+                return l;
+            }
+        }
+
+        return null;
+    }
+
+    // Find Course
+    public static Course findCourse(
+            College college, String id) {
+
+        for (Course c : college.getCourses()) {
+
+            if (c.getCourseId().equals(id)) {
+                return c;
+            }
+        }
+
+        return null;
+    }
 
     //Linear Search
     public void searchStudentById(String x) {
