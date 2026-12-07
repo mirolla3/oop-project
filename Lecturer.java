@@ -39,7 +39,11 @@ public Lecturer(String Id, String Name, String Email, String specialization) {
         return courses;
     }
 
-
+    public void displayCourses() {
+    for (Course course : courses) {
+        System.out.println(course.getCourseName());
+    }
+}
     
 
     @Override
@@ -47,7 +51,8 @@ public Lecturer(String Id, String Name, String Email, String specialization) {
         System.out.println("Lecturer's Name:"+" "+getName());
         System.out.println("Lecturer's Email:"+" "+getEmail());
         System.out.println("Lecturer's ID:"+" "+getId());
-        System.out.println("Lecturer's Courses:"+" "+getCourses());
+        System.out.print("Lecturer's Courses:");
+         displayCourses();
         System.out.println("Lecturer's Specialization:"+" "+getSpecialization());
 
     }
