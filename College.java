@@ -1,4 +1,4 @@
-package oop.project;
+package oop_project;
 
 import java.util.ArrayList;
 import java.util.List;

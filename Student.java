@@ -13,14 +13,6 @@ public class Student extends Person{
       private String department;
       private List<Enrollment> enrollments;
 
-
-    public Student() {
-        super();
-        department="no department";
-        CGPA=0;
-        enrollments = new ArrayList<>();
-    }
-
     public Student(String Id,String Name,String Email,String department) {
         super(Id,Name,Email);
         this.department = department;
@@ -30,6 +22,12 @@ public class Student extends Person{
     }
     
 
+    public Student() {
+        super();
+        department="no department";
+        CGPA=0;
+        enrollments = new ArrayList<>();
+    }
 
     public String getDepartment() {
         return department;
@@ -49,7 +47,10 @@ public class Student extends Person{
      public void registerCourse(Enrollment enrollment) {
         enrollments.add(enrollment);
     }
-
+    public void registerCourse(Course course, Lecturer lecturer) {
+        Enrollment enrollment = new Enrollment(this, course, lecturer);
+        enrollments.add(enrollment);
+    }
     public double getCGPA() {
         return CGPA;
     }

@@ -67,7 +67,7 @@ private Lecturer lecturer;
     System.out.println("Course ID:"+" "+getCourseId());
     System.out.println("Course Category:"+" "+getCategory());
     System.out.println("Description:"+" "+getDescription());
-    System.out.println("Lecturer "+ "Name:"+" "+getLecturer());
+    System.out.println("Lecturer Name: " + getLecturer().getName());
  
     }
 

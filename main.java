@@ -1,4 +1,4 @@
-package oop.project;
+package oop_project;
 
 public class mainClass {
 

@@ -17,7 +17,7 @@ private List<Course> courses;
     this.courses = new ArrayList<>();
 }
 
-public Lecturer(String specialization, String Id, String Name, String Email) {
+public Lecturer(String Id, String Name, String Email, String specialization) {
     super(Id, Name, Email);
     this.specialization = specialization;
     this.courses = new ArrayList<>();
